@@ -1,0 +1,2822 @@
+{
+ "built": "2026-12-03 11:54",
+ "sources": [
+  "lvr_landcsv",
+  "113S4",
+  "114S1",
+  "114S2",
+  "114S3",
+  "114S4",
+  "115S1",
+  "115S2",
+  "115S3",
+  "cur_20261203"
+ ],
+ "counties": {
+  "A": {
+   "name": "臺北市",
+   "sale": 23819,
+   "presale": 8611,
+   "rent": 42336,
+   "land": 4244,
+   "park": 1653,
+   "from": 20240531,
+   "to": 20261103,
+   "districts": {
+    "中山區": {
+     "sale": 3469,
+     "presale": 966,
+     "rent": 7295,
+     "land": 184,
+     "park": 232
+    },
+    "中正區": {
+     "sale": 1460,
+     "presale": 362,
+     "rent": 3050,
+     "land": 119,
+     "park": 90
+    },
+    "信義區": {
+     "sale": 1803,
+     "presale": 322,
+     "rent": 3463,
+     "land": 355,
+     "park": 183
+    },
+    "內湖區": {
+     "sale": 2612,
+     "presale": 262,
+     "rent": 3337,
+     "land": 764,
+     "park": 220
+    },
+    "北投區": {
+     "sale": 2179,
+     "presale": 1505,
+     "rent": 2730,
+     "land": 488,
+     "park": 90
+    },
+    "南港區": {
+     "sale": 979,
+     "presale": 834,
+     "rent": 1292,
+     "land": 188,
+     "park": 119
+    },
+    "士林區": {
+     "sale": 1740,
+     "presale": 607,
+     "rent": 3499,
+     "land": 701,
+     "park": 109
+    },
+    "大同區": {
+     "sale": 1150,
+     "presale": 679,
+     "rent": 3220,
+     "land": 164,
+     "park": 91
+    },
+    "大安區": {
+     "sale": 2861,
+     "presale": 670,
+     "rent": 4073,
+     "land": 420,
+     "park": 198
+    },
+    "文山區": {
+     "sale": 2049,
+     "presale": 1667,
+     "rent": 3049,
+     "land": 407,
+     "park": 146
+    },
+    "松山區": {
+     "sale": 1852,
+     "presale": 296,
+     "rent": 3116,
+     "land": 249,
+     "park": 119
+    },
+    "萬華區": {
+     "sale": 1665,
+     "presale": 441,
+     "rent": 4212,
+     "land": 205,
+     "park": 56
+    }
+   }
+  },
+  "B": {
+   "name": "臺中市",
+   "sale": 36311,
+   "presale": 14555,
+   "rent": 48190,
+   "land": 9319,
+   "park": 597,
+   "from": 20240531,
+   "to": 20261112,
+   "districts": {
+    "中區": {
+     "sale": 485,
+     "presale": 117,
+     "rent": 1273,
+     "land": 26,
+     "park": 5
+    },
+    "北區": {
+     "sale": 2827,
+     "presale": 247,
+     "rent": 5126,
+     "land": 142,
+     "park": 49
+    },
+    "北屯區": {
+     "sale": 5438,
+     "presale": 3255,
+     "rent": 6689,
+     "land": 645,
+     "park": 83
+    },
+    "南區": {
+     "sale": 2073,
+     "presale": 947,
+     "rent": 2661,
+     "land": 242,
+     "park": 37
+    },
+    "南屯區": {
+     "sale": 2745,
+     "presale": 1658,
+     "rent": 3727,
+     "land": 588,
+     "park": 114
+    },
+    "后里區": {
+     "sale": 409,
+     "presale": 308,
+     "rent": 172,
+     "land": 364,
+     "park": 0
+    },
+    "和平區": {
+     "sale": 2,
+     "presale": 0,
+     "rent": 0,
+     "land": 65,
+     "park": 0
+    },
+    "外埔區": {
+     "sale": 231,
+     "presale": 115,
+     "rent": 35,
+     "land": 156,
+     "park": 2
+    },
+    "大安區": {
+     "sale": 55,
+     "presale": 25,
+     "rent": 4,
+     "land": 162,
+     "park": 0
+    },
+    "大甲區": {
+     "sale": 453,
+     "presale": 154,
+     "rent": 129,
+     "land": 344,
+     "park": 0
+    },
+    "大肚區": {
+     "sale": 333,
+     "presale": 143,
+     "rent": 235,
+     "land": 216,
+     "park": 0
+    },
+    "大里區": {
+     "sale": 1583,
+     "presale": 294,
+     "rent": 1864,
+     "land": 430,
+     "park": 19
+    },
+    "大雅區": {
+     "sale": 599,
+     "presale": 122,
+     "rent": 538,
+     "land": 372,
+     "park": 7
+    },
+    "太平區": {
+     "sale": 3065,
+     "presale": 753,
+     "rent": 2027,
+     "land": 366,
+     "park": 36
+    },
+    "新社區": {
+     "sale": 91,
+     "presale": 8,
+     "rent": 25,
+     "land": 264,
+     "park": 0
+    },
+    "東勢區": {
+     "sale": 250,
+     "presale": 57,
+     "rent": 62,
+     "land": 500,
+     "park": 5
+    },
+    "東區": {
+     "sale": 941,
+     "presale": 140,
+     "rent": 1308,
+     "land": 191,
+     "park": 19
+    },
+    "梧棲區": {
+     "sale": 1603,
+     "presale": 798,
+     "rent": 1722,
+     "land": 246,
+     "park": 1
+    },
+    "沙鹿區": {
+     "sale": 1221,
+     "presale": 772,
+     "rent": 706,
+     "land": 586,
+     "park": 3
+    },
+    "清水區": {
+     "sale": 719,
+     "presale": 552,
+     "rent": 1256,
+     "land": 449,
+     "park": 1
+    },
+    "潭子區": {
+     "sale": 1222,
+     "presale": 227,
+     "rent": 693,
+     "land": 242,
+     "park": 24
+    },
+    "烏日區": {
+     "sale": 881,
+     "presale": 800,
+     "rent": 1128,
+     "land": 314,
+     "park": 9
+    },
+    "石岡區": {
+     "sale": 61,
+     "presale": 31,
+     "rent": 16,
+     "land": 179,
+     "park": 0
+    },
+    "神岡區": {
+     "sale": 323,
+     "presale": 92,
+     "rent": 195,
+     "land": 313,
+     "park": 2
+    },
+    "西區": {
+     "sale": 1918,
+     "presale": 293,
+     "rent": 3236,
+     "land": 150,
+     "park": 41
+    },
+    "西屯區": {
+     "sale": 4193,
+     "presale": 1941,
+     "rent": 7199,
+     "land": 601,
+     "park": 125
+    },
+    "豐原區": {
+     "sale": 1203,
+     "presale": 380,
+     "rent": 1205,
+     "land": 349,
+     "park": 9
+    },
+    "霧峰區": {
+     "sale": 437,
+     "presale": 57,
+     "rent": 3565,
+     "land": 329,
+     "park": 1
+    },
+    "龍井區": {
+     "sale": 950,
+     "presale": 269,
+     "rent": 1394,
+     "land": 488,
+     "park": 5
+    }
+   }
+  },
+  "C": {
+   "name": "基隆市",
+   "sale": 5473,
+   "presale": 660,
+   "rent": 6330,
+   "land": 331,
+   "park": 133,
+   "from": 20240601,
+   "to": 20261103,
+   "districts": {
+    "七堵區": {
+     "sale": 562,
+     "presale": 98,
+     "rent": 527,
+     "land": 119,
+     "park": 11
+    },
+    "中山區": {
+     "sale": 463,
+     "presale": 8,
+     "rent": 640,
+     "land": 37,
+     "park": 4
+    },
+    "中正區": {
+     "sale": 1196,
+     "presale": 40,
+     "rent": 1732,
+     "land": 39,
+     "park": 51
+    },
+    "仁愛區": {
+     "sale": 443,
+     "presale": 4,
+     "rent": 499,
+     "land": 13,
+     "park": 10
+    },
+    "信義區": {
+     "sale": 840,
+     "presale": 37,
+     "rent": 824,
+     "land": 39,
+     "park": 16
+    },
+    "安樂區": {
+     "sale": 1420,
+     "presale": 325,
+     "rent": 1414,
+     "land": 52,
+     "park": 36
+    },
+    "暖暖區": {
+     "sale": 549,
+     "presale": 148,
+     "rent": 694,
+     "land": 32,
+     "park": 5
+    }
+   }
+  },
+  "D": {
+   "name": "臺南市",
+   "sale": 21228,
+   "presale": 6759,
+   "rent": 27841,
+   "land": 13185,
+   "park": 200,
+   "from": 20240531,
+   "to": 20261112,
+   "districts": {
+    "七股區": {
+     "sale": 79,
+     "presale": 0,
+     "rent": 50,
+     "land": 221,
+     "park": 0
+    },
+    "下營區": {
+     "sale": 56,
+     "presale": 48,
+     "rent": 11,
+     "land": 194,
+     "park": 0
+    },
+    "中西區": {
+     "sale": 1038,
+     "presale": 149,
+     "rent": 2590,
+     "land": 151,
+     "park": 11
+    },
+    "仁德區": {
+     "sale": 1173,
+     "presale": 280,
+     "rent": 1258,
+     "land": 895,
+     "park": 7
+    },
+    "佳里區": {
+     "sale": 653,
+     "presale": 117,
+     "rent": 219,
+     "land": 388,
+     "park": 3
+    },
+    "六甲區": {
+     "sale": 119,
+     "presale": 64,
+     "rent": 37,
+     "land": 231,
+     "park": 0
+    },
+    "北區": {
+     "sale": 1434,
+     "presale": 219,
+     "rent": 2577,
+     "land": 280,
+     "park": 19
+    },
+    "北門區": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 3,
+     "land": 78,
+     "park": 0
+    },
+    "南化區": {
+     "sale": 12,
+     "presale": 0,
+     "rent": 0,
+     "land": 74,
+     "park": 0
+    },
+    "南區": {
+     "sale": 1249,
+     "presale": 69,
+     "rent": 1511,
+     "land": 418,
+     "park": 11
+    },
+    "善化區": {
+     "sale": 846,
+     "presale": 489,
+     "rent": 893,
+     "land": 669,
+     "park": 4
+    },
+    "大內區": {
+     "sale": 19,
+     "presale": 1,
+     "rent": 9,
+     "land": 144,
+     "park": 0
+    },
+    "學甲區": {
+     "sale": 247,
+     "presale": 44,
+     "rent": 160,
+     "land": 351,
+     "park": 1
+    },
+    "安南區": {
+     "sale": 1999,
+     "presale": 1199,
+     "rent": 1996,
+     "land": 1413,
+     "park": 16
+    },
+    "安定區": {
+     "sale": 361,
+     "presale": 141,
+     "rent": 312,
+     "land": 597,
+     "park": 5
+    },
+    "安平區": {
+     "sale": 1277,
+     "presale": 55,
+     "rent": 2159,
+     "land": 94,
+     "park": 23
+    },
+    "官田區": {
+     "sale": 153,
+     "presale": 26,
+     "rent": 31,
+     "land": 326,
+     "park": 0
+    },
+    "將軍區": {
+     "sale": 48,
+     "presale": 1,
+     "rent": 4,
+     "land": 237,
+     "park": 0
+    },
+    "山上區": {
+     "sale": 64,
+     "presale": 36,
+     "rent": 2,
+     "land": 134,
+     "park": 0
+    },
+    "左鎮區": {
+     "sale": 1,
+     "presale": 0,
+     "rent": 0,
+     "land": 75,
+     "park": 0
+    },
+    "後壁區": {
+     "sale": 88,
+     "presale": 29,
+     "rent": 12,
+     "land": 351,
+     "park": 0
+    },
+    "新化區": {
+     "sale": 227,
+     "presale": 176,
+     "rent": 173,
+     "land": 315,
+     "park": 6
+    },
+    "新市區": {
+     "sale": 633,
+     "presale": 162,
+     "rent": 1114,
+     "land": 352,
+     "park": 2
+    },
+    "新營區": {
+     "sale": 877,
+     "presale": 560,
+     "rent": 405,
+     "land": 479,
+     "park": 21
+    },
+    "東區": {
+     "sale": 2266,
+     "presale": 1042,
+     "rent": 4681,
+     "land": 217,
+     "park": 21
+    },
+    "東山區": {
+     "sale": 75,
+     "presale": 0,
+     "rent": 9,
+     "land": 365,
+     "park": 0
+    },
+    "柳營區": {
+     "sale": 122,
+     "presale": 7,
+     "rent": 37,
+     "land": 404,
+     "park": 0
+    },
+    "楠西區": {
+     "sale": 60,
+     "presale": 15,
+     "rent": 6,
+     "land": 99,
+     "park": 0
+    },
+    "歸仁區": {
+     "sale": 1495,
+     "presale": 623,
+     "rent": 940,
+     "land": 613,
+     "park": 8
+    },
+    "永康區": {
+     "sale": 3037,
+     "presale": 885,
+     "rent": 6142,
+     "land": 708,
+     "park": 23
+    },
+    "玉井區": {
+     "sale": 91,
+     "presale": 15,
+     "rent": 24,
+     "land": 153,
+     "park": 0
+    },
+    "白河區": {
+     "sale": 189,
+     "presale": 15,
+     "rent": 70,
+     "land": 710,
+     "park": 0
+    },
+    "西港區": {
+     "sale": 299,
+     "presale": 53,
+     "rent": 64,
+     "land": 266,
+     "park": 1
+    },
+    "關廟區": {
+     "sale": 259,
+     "presale": 141,
+     "rent": 99,
+     "land": 385,
+     "park": 0
+    },
+    "鹽水區": {
+     "sale": 231,
+     "presale": 16,
+     "rent": 108,
+     "land": 346,
+     "park": 0
+    },
+    "麻豆區": {
+     "sale": 448,
+     "presale": 82,
+     "rent": 135,
+     "land": 400,
+     "park": 18
+    },
+    "龍崎區": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 52,
+     "park": 0
+    }
+   }
+  },
+  "E": {
+   "name": "高雄市",
+   "sale": 37061,
+   "presale": 7365,
+   "rent": 46380,
+   "land": 9989,
+   "park": 464,
+   "from": 20240531,
+   "to": 20261113,
+   "districts": {
+    "三民區": {
+     "sale": 5461,
+     "presale": 1127,
+     "rent": 7535,
+     "land": 291,
+     "park": 62
+    },
+    "仁武區": {
+     "sale": 1725,
+     "presale": 368,
+     "rent": 934,
+     "land": 614,
+     "park": 15
+    },
+    "內門區": {
+     "sale": 12,
+     "presale": 0,
+     "rent": 0,
+     "land": 122,
+     "park": 0
+    },
+    "六龜區": {
+     "sale": 33,
+     "presale": 0,
+     "rent": 2,
+     "land": 115,
+     "park": 0
+    },
+    "前金區": {
+     "sale": 748,
+     "presale": 179,
+     "rent": 1433,
+     "land": 70,
+     "park": 9
+    },
+    "前鎮區": {
+     "sale": 2397,
+     "presale": 511,
+     "rent": 3436,
+     "land": 196,
+     "park": 57
+    },
+    "大寮區": {
+     "sale": 1219,
+     "presale": 188,
+     "rent": 862,
+     "land": 1617,
+     "park": 6
+    },
+    "大樹區": {
+     "sale": 400,
+     "presale": 50,
+     "rent": 112,
+     "land": 238,
+     "park": 4
+    },
+    "大社區": {
+     "sale": 413,
+     "presale": 194,
+     "rent": 657,
+     "land": 357,
+     "park": 1
+    },
+    "小港區": {
+     "sale": 1906,
+     "presale": 286,
+     "rent": 1986,
+     "land": 620,
+     "park": 14
+    },
+    "岡山區": {
+     "sale": 807,
+     "presale": 147,
+     "rent": 794,
+     "land": 452,
+     "park": 3
+    },
+    "左營區": {
+     "sale": 3067,
+     "presale": 480,
+     "rent": 4278,
+     "land": 186,
+     "park": 56
+    },
+    "彌陀區": {
+     "sale": 50,
+     "presale": 9,
+     "rent": 14,
+     "land": 112,
+     "park": 0
+    },
+    "新興區": {
+     "sale": 1135,
+     "presale": 674,
+     "rent": 2443,
+     "land": 64,
+     "park": 10
+    },
+    "旗山區": {
+     "sale": 208,
+     "presale": 29,
+     "rent": 66,
+     "land": 358,
+     "park": 0
+    },
+    "旗津區": {
+     "sale": 44,
+     "presale": 0,
+     "rent": 32,
+     "land": 22,
+     "park": 0
+    },
+    "杉林區": {
+     "sale": 11,
+     "presale": 0,
+     "rent": 1,
+     "land": 88,
+     "park": 0
+    },
+    "林園區": {
+     "sale": 799,
+     "presale": 184,
+     "rent": 327,
+     "land": 410,
+     "park": 0
+    },
+    "桃源區": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 25,
+     "park": 0
+    },
+    "梓官區": {
+     "sale": 322,
+     "presale": 40,
+     "rent": 96,
+     "land": 228,
+     "park": 0
+    },
+    "楠梓區": {
+     "sale": 4061,
+     "presale": 850,
+     "rent": 5002,
+     "land": 216,
+     "park": 21
+    },
+    "橋頭區": {
+     "sale": 847,
+     "presale": 271,
+     "rent": 966,
+     "land": 487,
+     "park": 2
+    },
+    "永安區": {
+     "sale": 30,
+     "presale": 0,
+     "rent": 14,
+     "land": 78,
+     "park": 0
+    },
+    "湖內區": {
+     "sale": 305,
+     "presale": 82,
+     "rent": 820,
+     "land": 190,
+     "park": 0
+    },
+    "燕巢區": {
+     "sale": 244,
+     "presale": 39,
+     "rent": 685,
+     "land": 450,
+     "park": 0
+    },
+    "田寮區": {
+     "sale": 2,
+     "presale": 0,
+     "rent": 1,
+     "land": 90,
+     "park": 0
+    },
+    "甲仙區": {
+     "sale": 27,
+     "presale": 0,
+     "rent": 15,
+     "land": 41,
+     "park": 1
+    },
+    "美濃區": {
+     "sale": 143,
+     "presale": 34,
+     "rent": 19,
+     "land": 389,
+     "park": 0
+    },
+    "苓雅區": {
+     "sale": 2684,
+     "presale": 466,
+     "rent": 4878,
+     "land": 178,
+     "park": 50
+    },
+    "茂林區": {
+     "sale": 1,
+     "presale": 0,
+     "rent": 0,
+     "land": 14,
+     "park": 0
+    },
+    "茄萣區": {
+     "sale": 125,
+     "presale": 1,
+     "rent": 60,
+     "land": 77,
+     "park": 0
+    },
+    "路竹區": {
+     "sale": 258,
+     "presale": 116,
+     "rent": 129,
+     "land": 407,
+     "park": 0
+    },
+    "那瑪夏區": {
+     "sale": 1,
+     "presale": 0,
+     "rent": 0,
+     "land": 32,
+     "park": 0
+    },
+    "阿蓮區": {
+     "sale": 185,
+     "presale": 22,
+     "rent": 36,
+     "land": 165,
+     "park": 0
+    },
+    "鳥松區": {
+     "sale": 554,
+     "presale": 63,
+     "rent": 465,
+     "land": 450,
+     "park": 15
+    },
+    "鳳山區": {
+     "sale": 4369,
+     "presale": 422,
+     "rent": 4390,
+     "land": 318,
+     "park": 22
+    },
+    "鹽埕區": {
+     "sale": 409,
+     "presale": 84,
+     "rent": 798,
+     "land": 33,
+     "park": 2
+    },
+    "鼓山區": {
+     "sale": 2059,
+     "presale": 449,
+     "rent": 3094,
+     "land": 189,
+     "park": 114
+    }
+   }
+  },
+  "F": {
+   "name": "新北市",
+   "sale": 49772,
+   "presale": 18966,
+   "rent": 73190,
+   "land": 7123,
+   "park": 2247,
+   "from": 20240531,
+   "to": 20261117,
+   "districts": {
+    "三峽區": {
+     "sale": 1083,
+     "presale": 163,
+     "rent": 2521,
+     "land": 343,
+     "park": 49
+    },
+    "三芝區": {
+     "sale": 478,
+     "presale": 18,
+     "rent": 734,
+     "land": 169,
+     "park": 58
+    },
+    "三重區": {
+     "sale": 4775,
+     "presale": 3353,
+     "rent": 7600,
+     "land": 395,
+     "park": 163
+    },
+    "中和區": {
+     "sale": 4600,
+     "presale": 1955,
+     "rent": 7794,
+     "land": 418,
+     "park": 227
+    },
+    "五股區": {
+     "sale": 1523,
+     "presale": 404,
+     "rent": 3243,
+     "land": 202,
+     "park": 34
+    },
+    "八里區": {
+     "sale": 703,
+     "presale": 157,
+     "rent": 1101,
+     "land": 191,
+     "park": 16
+    },
+    "土城區": {
+     "sale": 2606,
+     "presale": 1016,
+     "rent": 3651,
+     "land": 283,
+     "park": 123
+    },
+    "坪林區": {
+     "sale": 1,
+     "presale": 0,
+     "rent": 0,
+     "land": 45,
+     "park": 0
+    },
+    "平溪區": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 68,
+     "park": 0
+    },
+    "新店區": {
+     "sale": 3852,
+     "presale": 1216,
+     "rent": 4365,
+     "land": 554,
+     "park": 167
+    },
+    "新莊區": {
+     "sale": 4915,
+     "presale": 1885,
+     "rent": 6038,
+     "land": 548,
+     "park": 253
+    },
+    "板橋區": {
+     "sale": 5510,
+     "presale": 2259,
+     "rent": 8282,
+     "land": 355,
+     "park": 269
+    },
+    "林口區": {
+     "sale": 2488,
+     "presale": 2271,
+     "rent": 1850,
+     "land": 447,
+     "park": 71
+    },
+    "樹林區": {
+     "sale": 1397,
+     "presale": 162,
+     "rent": 1904,
+     "land": 349,
+     "park": 78
+    },
+    "永和區": {
+     "sale": 1934,
+     "presale": 712,
+     "rent": 3407,
+     "land": 263,
+     "park": 124
+    },
+    "汐止區": {
+     "sale": 3316,
+     "presale": 310,
+     "rent": 4283,
+     "land": 327,
+     "park": 257
+    },
+    "泰山區": {
+     "sale": 889,
+     "presale": 746,
+     "rent": 1576,
+     "land": 127,
+     "park": 27
+    },
+    "淡水區": {
+     "sale": 6141,
+     "presale": 1541,
+     "rent": 9923,
+     "land": 692,
+     "park": 198
+    },
+    "深坑區": {
+     "sale": 278,
+     "presale": 28,
+     "rent": 146,
+     "land": 47,
+     "park": 5
+    },
+    "烏來區": {
+     "sale": 4,
+     "presale": 0,
+     "rent": 3,
+     "land": 9,
+     "park": 0
+    },
+    "瑞芳區": {
+     "sale": 234,
+     "presale": 0,
+     "rent": 166,
+     "land": 306,
+     "park": 0
+    },
+    "石碇區": {
+     "sale": 4,
+     "presale": 0,
+     "rent": 4,
+     "land": 55,
+     "park": 0
+    },
+    "石門區": {
+     "sale": 26,
+     "presale": 0,
+     "rent": 4,
+     "land": 52,
+     "park": 0
+    },
+    "萬里區": {
+     "sale": 300,
+     "presale": 0,
+     "rent": 150,
+     "land": 83,
+     "park": 4
+    },
+    "蘆洲區": {
+     "sale": 1634,
+     "presale": 141,
+     "rent": 2650,
+     "land": 171,
+     "park": 108
+    },
+    "貢寮區": {
+     "sale": 28,
+     "presale": 0,
+     "rent": 2,
+     "land": 170,
+     "park": 0
+    },
+    "金山區": {
+     "sale": 184,
+     "presale": 32,
+     "rent": 87,
+     "land": 142,
+     "park": 6
+    },
+    "雙溪區": {
+     "sale": 12,
+     "presale": 0,
+     "rent": 3,
+     "land": 83,
+     "park": 0
+    },
+    "鶯歌區": {
+     "sale": 857,
+     "presale": 597,
+     "rent": 1703,
+     "land": 229,
+     "park": 10
+    }
+   }
+  },
+  "G": {
+   "name": "宜蘭縣",
+   "sale": 6428,
+   "presale": 2662,
+   "rent": 3588,
+   "land": 3566,
+   "park": 40,
+   "from": 20240531,
+   "to": 20261104,
+   "districts": {
+    "三星鄉": {
+     "sale": 379,
+     "presale": 215,
+     "rent": 33,
+     "land": 350,
+     "park": 0
+    },
+    "五結鄉": {
+     "sale": 767,
+     "presale": 410,
+     "rent": 358,
+     "land": 415,
+     "park": 3
+    },
+    "冬山鄉": {
+     "sale": 716,
+     "presale": 357,
+     "rent": 173,
+     "land": 493,
+     "park": 0
+    },
+    "南澳鄉": {
+     "sale": 2,
+     "presale": 0,
+     "rent": 0,
+     "land": 81,
+     "park": 0
+    },
+    "員山鄉": {
+     "sale": 332,
+     "presale": 251,
+     "rent": 107,
+     "land": 354,
+     "park": 0
+    },
+    "壯圍鄉": {
+     "sale": 331,
+     "presale": 220,
+     "rent": 58,
+     "land": 376,
+     "park": 1
+    },
+    "大同鄉": {
+     "sale": 5,
+     "presale": 0,
+     "rent": 0,
+     "land": 43,
+     "park": 0
+    },
+    "宜蘭市": {
+     "sale": 1246,
+     "presale": 447,
+     "rent": 1153,
+     "land": 421,
+     "park": 8
+    },
+    "礁溪鄉": {
+     "sale": 1100,
+     "presale": 176,
+     "rent": 529,
+     "land": 416,
+     "park": 14
+    },
+    "羅東鎮": {
+     "sale": 863,
+     "presale": 204,
+     "rent": 870,
+     "land": 229,
+     "park": 11
+    },
+    "蘇澳鎮": {
+     "sale": 383,
+     "presale": 204,
+     "rent": 176,
+     "land": 186,
+     "park": 0
+    },
+    "頭城鎮": {
+     "sale": 304,
+     "presale": 178,
+     "rent": 131,
+     "land": 202,
+     "park": 3
+    }
+   }
+  },
+  "H": {
+   "name": "桃園市",
+   "sale": 37852,
+   "presale": 17916,
+   "rent": 79287,
+   "land": 12619,
+   "park": 775,
+   "from": 20240531,
+   "to": 20261113,
+   "districts": {
+    "中壢區": {
+     "sale": 7529,
+     "presale": 3416,
+     "rent": 18136,
+     "land": 1947,
+     "park": 174
+    },
+    "八德區": {
+     "sale": 3035,
+     "presale": 1123,
+     "rent": 7271,
+     "land": 619,
+     "park": 30
+    },
+    "大園區": {
+     "sale": 3304,
+     "presale": 3141,
+     "rent": 2852,
+     "land": 1035,
+     "park": 17
+    },
+    "大溪區": {
+     "sale": 879,
+     "presale": 209,
+     "rent": 1921,
+     "land": 821,
+     "park": 10
+    },
+    "平鎮區": {
+     "sale": 2591,
+     "presale": 796,
+     "rent": 6012,
+     "land": 1164,
+     "park": 22
+    },
+    "復興區": {
+     "sale": 12,
+     "presale": 0,
+     "rent": 0,
+     "land": 125,
+     "park": 0
+    },
+    "新屋區": {
+     "sale": 892,
+     "presale": 371,
+     "rent": 315,
+     "land": 790,
+     "park": 2
+    },
+    "桃園區": {
+     "sale": 6956,
+     "presale": 3139,
+     "rent": 18081,
+     "land": 957,
+     "park": 274
+    },
+    "楊梅區": {
+     "sale": 2889,
+     "presale": 1460,
+     "rent": 5670,
+     "land": 974,
+     "park": 39
+    },
+    "蘆竹區": {
+     "sale": 2549,
+     "presale": 1178,
+     "rent": 4742,
+     "land": 1610,
+     "park": 84
+    },
+    "觀音區": {
+     "sale": 2147,
+     "presale": 1127,
+     "rent": 4581,
+     "land": 979,
+     "park": 9
+    },
+    "龍潭區": {
+     "sale": 1726,
+     "presale": 440,
+     "rent": 3082,
+     "land": 811,
+     "park": 51
+    },
+    "龜山區": {
+     "sale": 3343,
+     "presale": 1516,
+     "rent": 6624,
+     "land": 787,
+     "park": 63
+    }
+   }
+  },
+  "I": {
+   "name": "嘉義市",
+   "sale": 2953,
+   "presale": 1075,
+   "rent": 3169,
+   "land": 1016,
+   "park": 40,
+   "from": 20240601,
+   "to": 20261107,
+   "districts": {
+    "嘉義市": {
+     "sale": 2953,
+     "presale": 1075,
+     "rent": 3169,
+     "land": 1016,
+     "park": 40
+    }
+   }
+  },
+  "J": {
+   "name": "新竹縣",
+   "sale": 7544,
+   "presale": 3110,
+   "rent": 2877,
+   "land": 5574,
+   "park": 187,
+   "from": 20240531,
+   "to": 20261111,
+   "districts": {
+    "五峰鄉": {
+     "sale": 2,
+     "presale": 0,
+     "rent": 0,
+     "land": 66,
+     "park": 0
+    },
+    "北埔鄉": {
+     "sale": 50,
+     "presale": 28,
+     "rent": 3,
+     "land": 108,
+     "park": 0
+    },
+    "寶山鄉": {
+     "sale": 132,
+     "presale": 509,
+     "rent": 30,
+     "land": 498,
+     "park": 0
+    },
+    "尖石鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 107,
+     "park": 0
+    },
+    "峨眉鄉": {
+     "sale": 20,
+     "presale": 0,
+     "rent": 1,
+     "land": 101,
+     "park": 0
+    },
+    "新埔鎮": {
+     "sale": 296,
+     "presale": 110,
+     "rent": 43,
+     "land": 559,
+     "park": 1
+    },
+    "新豐鄉": {
+     "sale": 1015,
+     "presale": 268,
+     "rent": 341,
+     "land": 602,
+     "park": 0
+    },
+    "橫山鄉": {
+     "sale": 37,
+     "presale": 14,
+     "rent": 0,
+     "land": 220,
+     "park": 1
+    },
+    "湖口鄉": {
+     "sale": 1461,
+     "presale": 702,
+     "rent": 536,
+     "land": 974,
+     "park": 4
+    },
+    "竹北市": {
+     "sale": 3150,
+     "presale": 947,
+     "rent": 1531,
+     "land": 839,
+     "park": 155
+    },
+    "竹東鎮": {
+     "sale": 1020,
+     "presale": 371,
+     "rent": 288,
+     "land": 831,
+     "park": 26
+    },
+    "芎林鄉": {
+     "sale": 205,
+     "presale": 104,
+     "rent": 34,
+     "land": 250,
+     "park": 0
+    },
+    "關西鎮": {
+     "sale": 156,
+     "presale": 57,
+     "rent": 70,
+     "land": 419,
+     "park": 0
+    }
+   }
+  },
+  "K": {
+   "name": "苗栗縣",
+   "sale": 5220,
+   "presale": 2877,
+   "rent": 2159,
+   "land": 5406,
+   "park": 61,
+   "from": 20240531,
+   "to": 20261104,
+   "districts": {
+    "三灣鄉": {
+     "sale": 20,
+     "presale": 0,
+     "rent": 0,
+     "land": 168,
+     "park": 0
+    },
+    "三義鄉": {
+     "sale": 75,
+     "presale": 50,
+     "rent": 3,
+     "land": 149,
+     "park": 0
+    },
+    "公館鄉": {
+     "sale": 214,
+     "presale": 120,
+     "rent": 15,
+     "land": 298,
+     "park": 0
+    },
+    "卓蘭鎮": {
+     "sale": 35,
+     "presale": 2,
+     "rent": 0,
+     "land": 156,
+     "park": 0
+    },
+    "南庄鄉": {
+     "sale": 18,
+     "presale": 0,
+     "rent": 0,
+     "land": 167,
+     "park": 0
+    },
+    "大湖鄉": {
+     "sale": 43,
+     "presale": 1,
+     "rent": 5,
+     "land": 192,
+     "park": 0
+    },
+    "後龍鎮": {
+     "sale": 287,
+     "presale": 457,
+     "rent": 53,
+     "land": 773,
+     "park": 0
+    },
+    "泰安鄉": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 0,
+     "land": 117,
+     "park": 0
+    },
+    "獅潭鄉": {
+     "sale": 12,
+     "presale": 0,
+     "rent": 0,
+     "land": 106,
+     "park": 0
+    },
+    "竹南鎮": {
+     "sale": 1262,
+     "presale": 1043,
+     "rent": 796,
+     "land": 585,
+     "park": 16
+    },
+    "苑裡鎮": {
+     "sale": 351,
+     "presale": 221,
+     "rent": 28,
+     "land": 462,
+     "park": 1
+    },
+    "苗栗市": {
+     "sale": 1064,
+     "presale": 290,
+     "rent": 421,
+     "land": 320,
+     "park": 4
+    },
+    "西湖鄉": {
+     "sale": 5,
+     "presale": 0,
+     "rent": 0,
+     "land": 93,
+     "park": 0
+    },
+    "通霄鎮": {
+     "sale": 108,
+     "presale": 8,
+     "rent": 4,
+     "land": 385,
+     "park": 11
+    },
+    "造橋鄉": {
+     "sale": 177,
+     "presale": 2,
+     "rent": 122,
+     "land": 232,
+     "park": 0
+    },
+    "銅鑼鄉": {
+     "sale": 100,
+     "presale": 66,
+     "rent": 37,
+     "land": 156,
+     "park": 0
+    },
+    "頭份市": {
+     "sale": 1397,
+     "presale": 613,
+     "rent": 671,
+     "land": 707,
+     "park": 29
+    },
+    "頭屋鄉": {
+     "sale": 49,
+     "presale": 4,
+     "rent": 4,
+     "land": 340,
+     "park": 0
+    }
+   }
+  },
+  "M": {
+   "name": "南投縣",
+   "sale": 3218,
+   "presale": 773,
+   "rent": 1635,
+   "land": 3992,
+   "park": 9,
+   "from": 20240531,
+   "to": 20261110,
+   "districts": {
+    "中寮鄉": {
+     "sale": 56,
+     "presale": 0,
+     "rent": 1,
+     "land": 212,
+     "park": 0
+    },
+    "仁愛鄉": {
+     "sale": 9,
+     "presale": 0,
+     "rent": 0,
+     "land": 171,
+     "park": 0
+    },
+    "信義鄉": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 0,
+     "land": 45,
+     "park": 0
+    },
+    "南投市": {
+     "sale": 861,
+     "presale": 176,
+     "rent": 296,
+     "land": 645,
+     "park": 7
+    },
+    "名間鄉": {
+     "sale": 113,
+     "presale": 3,
+     "rent": 29,
+     "land": 332,
+     "park": 0
+    },
+    "國姓鄉": {
+     "sale": 52,
+     "presale": 0,
+     "rent": 3,
+     "land": 168,
+     "park": 0
+    },
+    "埔里鎮": {
+     "sale": 640,
+     "presale": 197,
+     "rent": 189,
+     "land": 659,
+     "park": 2
+    },
+    "水里鄉": {
+     "sale": 58,
+     "presale": 0,
+     "rent": 4,
+     "land": 158,
+     "park": 0
+    },
+    "竹山鎮": {
+     "sale": 395,
+     "presale": 72,
+     "rent": 55,
+     "land": 505,
+     "park": 0
+    },
+    "草屯鎮": {
+     "sale": 851,
+     "presale": 295,
+     "rent": 1014,
+     "land": 615,
+     "park": 0
+    },
+    "集集鎮": {
+     "sale": 57,
+     "presale": 3,
+     "rent": 12,
+     "land": 112,
+     "park": 0
+    },
+    "魚池鄉": {
+     "sale": 51,
+     "presale": 5,
+     "rent": 25,
+     "land": 167,
+     "park": 0
+    },
+    "鹿谷鄉": {
+     "sale": 72,
+     "presale": 22,
+     "rent": 7,
+     "land": 203,
+     "park": 0
+    }
+   }
+  },
+  "N": {
+   "name": "彰化縣",
+   "sale": 7465,
+   "presale": 2410,
+   "rent": 3197,
+   "land": 7259,
+   "park": 25,
+   "from": 20240531,
+   "to": 20261116,
+   "districts": {
+    "二林鎮": {
+     "sale": 423,
+     "presale": 70,
+     "rent": 105,
+     "land": 390,
+     "park": 0
+    },
+    "二水鄉": {
+     "sale": 50,
+     "presale": 0,
+     "rent": 1,
+     "land": 79,
+     "park": 0
+    },
+    "伸港鄉": {
+     "sale": 264,
+     "presale": 111,
+     "rent": 24,
+     "land": 167,
+     "park": 0
+    },
+    "北斗鎮": {
+     "sale": 328,
+     "presale": 62,
+     "rent": 40,
+     "land": 211,
+     "park": 0
+    },
+    "和美鎮": {
+     "sale": 458,
+     "presale": 146,
+     "rent": 123,
+     "land": 492,
+     "park": 8
+    },
+    "員林市": {
+     "sale": 1051,
+     "presale": 301,
+     "rent": 880,
+     "land": 450,
+     "park": 6
+    },
+    "埔心鄉": {
+     "sale": 242,
+     "presale": 143,
+     "rent": 38,
+     "land": 300,
+     "park": 0
+    },
+    "埔鹽鄉": {
+     "sale": 144,
+     "presale": 37,
+     "rent": 10,
+     "land": 247,
+     "park": 0
+    },
+    "埤頭鄉": {
+     "sale": 137,
+     "presale": 29,
+     "rent": 13,
+     "land": 228,
+     "park": 0
+    },
+    "大城鄉": {
+     "sale": 18,
+     "presale": 0,
+     "rent": 0,
+     "land": 273,
+     "park": 0
+    },
+    "大村鄉": {
+     "sale": 194,
+     "presale": 99,
+     "rent": 218,
+     "land": 216,
+     "park": 0
+    },
+    "彰化市": {
+     "sale": 1534,
+     "presale": 437,
+     "rent": 1365,
+     "land": 687,
+     "park": 11
+    },
+    "永靖鄉": {
+     "sale": 165,
+     "presale": 88,
+     "rent": 10,
+     "land": 243,
+     "park": 0
+    },
+    "溪州鄉": {
+     "sale": 143,
+     "presale": 39,
+     "rent": 14,
+     "land": 314,
+     "park": 0
+    },
+    "溪湖鎮": {
+     "sale": 314,
+     "presale": 163,
+     "rent": 88,
+     "land": 296,
+     "park": 0
+    },
+    "田中鎮": {
+     "sale": 301,
+     "presale": 54,
+     "rent": 34,
+     "land": 252,
+     "park": 0
+    },
+    "田尾鄉": {
+     "sale": 93,
+     "presale": 27,
+     "rent": 10,
+     "land": 195,
+     "park": 0
+    },
+    "社頭鄉": {
+     "sale": 222,
+     "presale": 111,
+     "rent": 21,
+     "land": 240,
+     "park": 0
+    },
+    "福興鄉": {
+     "sale": 171,
+     "presale": 62,
+     "rent": 30,
+     "land": 253,
+     "park": 0
+    },
+    "秀水鄉": {
+     "sale": 206,
+     "presale": 72,
+     "rent": 16,
+     "land": 232,
+     "park": 0
+    },
+    "竹塘鄉": {
+     "sale": 65,
+     "presale": 20,
+     "rent": 8,
+     "land": 153,
+     "park": 0
+    },
+    "線西鄉": {
+     "sale": 97,
+     "presale": 44,
+     "rent": 14,
+     "land": 79,
+     "park": 0
+    },
+    "芬園鄉": {
+     "sale": 84,
+     "presale": 26,
+     "rent": 6,
+     "land": 225,
+     "park": 0
+    },
+    "花壇鄉": {
+     "sale": 262,
+     "presale": 177,
+     "rent": 36,
+     "land": 268,
+     "park": 0
+    },
+    "芳苑鄉": {
+     "sale": 132,
+     "presale": 13,
+     "rent": 14,
+     "land": 404,
+     "park": 0
+    },
+    "鹿港鎮": {
+     "sale": 367,
+     "presale": 79,
+     "rent": 79,
+     "land": 365,
+     "park": 0
+    }
+   }
+  },
+  "O": {
+   "name": "新竹市",
+   "sale": 4995,
+   "presale": 1446,
+   "rent": 3020,
+   "land": 1763,
+   "park": 113,
+   "from": 20240531,
+   "to": 20261106,
+   "districts": {
+    "新竹市": {
+     "sale": 4995,
+     "presale": 1446,
+     "rent": 3020,
+     "land": 1763,
+     "park": 113
+    }
+   }
+  },
+  "P": {
+   "name": "雲林縣",
+   "sale": 4420,
+   "presale": 1526,
+   "rent": 1361,
+   "land": 6384,
+   "park": 18,
+   "from": 20240531,
+   "to": 20261113,
+   "districts": {
+    "二崙鄉": {
+     "sale": 78,
+     "presale": 0,
+     "rent": 1,
+     "land": 292,
+     "park": 0
+    },
+    "元長鄉": {
+     "sale": 57,
+     "presale": 23,
+     "rent": 28,
+     "land": 329,
+     "park": 0
+    },
+    "北港鎮": {
+     "sale": 239,
+     "presale": 55,
+     "rent": 84,
+     "land": 274,
+     "park": 5
+    },
+    "口湖鄉": {
+     "sale": 24,
+     "presale": 0,
+     "rent": 3,
+     "land": 223,
+     "park": 0
+    },
+    "古坑鄉": {
+     "sale": 154,
+     "presale": 20,
+     "rent": 9,
+     "land": 682,
+     "park": 0
+    },
+    "台西鄉": {
+     "sale": 20,
+     "presale": 0,
+     "rent": 1,
+     "land": 259,
+     "park": 0
+    },
+    "四湖鄉": {
+     "sale": 25,
+     "presale": 0,
+     "rent": 2,
+     "land": 308,
+     "park": 0
+    },
+    "土庫鎮": {
+     "sale": 181,
+     "presale": 73,
+     "rent": 5,
+     "land": 270,
+     "park": 0
+    },
+    "大埤鄉": {
+     "sale": 55,
+     "presale": 3,
+     "rent": 14,
+     "land": 230,
+     "park": 0
+    },
+    "崙背鄉": {
+     "sale": 126,
+     "presale": 32,
+     "rent": 3,
+     "land": 202,
+     "park": 0
+    },
+    "斗六市": {
+     "sale": 1427,
+     "presale": 520,
+     "rent": 673,
+     "land": 741,
+     "park": 8
+    },
+    "斗南鎮": {
+     "sale": 489,
+     "presale": 154,
+     "rent": 214,
+     "land": 425,
+     "park": 4
+    },
+    "東勢鄉": {
+     "sale": 18,
+     "presale": 0,
+     "rent": 2,
+     "land": 249,
+     "park": 0
+    },
+    "林內鄉": {
+     "sale": 48,
+     "presale": 15,
+     "rent": 4,
+     "land": 141,
+     "park": 0
+    },
+    "水林鄉": {
+     "sale": 41,
+     "presale": 4,
+     "rent": 2,
+     "land": 275,
+     "park": 0
+    },
+    "莿桐鄉": {
+     "sale": 142,
+     "presale": 23,
+     "rent": 4,
+     "land": 264,
+     "park": 0
+    },
+    "虎尾鎮": {
+     "sale": 796,
+     "presale": 396,
+     "rent": 285,
+     "land": 558,
+     "park": 1
+    },
+    "褒忠鄉": {
+     "sale": 34,
+     "presale": 6,
+     "rent": 0,
+     "land": 147,
+     "park": 0
+    },
+    "西螺鎮": {
+     "sale": 325,
+     "presale": 165,
+     "rent": 24,
+     "land": 334,
+     "park": 0
+    },
+    "麥寮鄉": {
+     "sale": 141,
+     "presale": 37,
+     "rent": 3,
+     "land": 181,
+     "park": 0
+    }
+   }
+  },
+  "Q": {
+   "name": "嘉義縣",
+   "sale": 2892,
+   "presale": 902,
+   "rent": 1912,
+   "land": 5827,
+   "park": 10,
+   "from": 20240531,
+   "to": 20261117,
+   "districts": {
+    "中埔鄉": {
+     "sale": 310,
+     "presale": 107,
+     "rent": 63,
+     "land": 456,
+     "park": 0
+    },
+    "六腳鄉": {
+     "sale": 64,
+     "presale": 9,
+     "rent": 5,
+     "land": 479,
+     "park": 0
+    },
+    "大埔鄉": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 0,
+     "land": 8,
+     "park": 0
+    },
+    "大林鎮": {
+     "sale": 298,
+     "presale": 93,
+     "rent": 148,
+     "land": 410,
+     "park": 2
+    },
+    "太保市": {
+     "sale": 434,
+     "presale": 186,
+     "rent": 667,
+     "land": 565,
+     "park": 1
+    },
+    "布袋鎮": {
+     "sale": 65,
+     "presale": 0,
+     "rent": 9,
+     "land": 171,
+     "park": 0
+    },
+    "新港鄉": {
+     "sale": 143,
+     "presale": 86,
+     "rent": 28,
+     "land": 358,
+     "park": 0
+    },
+    "朴子市": {
+     "sale": 298,
+     "presale": 73,
+     "rent": 204,
+     "land": 371,
+     "park": 0
+    },
+    "東石鄉": {
+     "sale": 55,
+     "presale": 0,
+     "rent": 2,
+     "land": 178,
+     "park": 0
+    },
+    "梅山鄉": {
+     "sale": 56,
+     "presale": 4,
+     "rent": 21,
+     "land": 201,
+     "park": 0
+    },
+    "民雄鄉": {
+     "sale": 597,
+     "presale": 280,
+     "rent": 643,
+     "land": 584,
+     "park": 3
+    },
+    "水上鄉": {
+     "sale": 346,
+     "presale": 34,
+     "rent": 64,
+     "land": 997,
+     "park": 0
+    },
+    "溪口鄉": {
+     "sale": 33,
+     "presale": 0,
+     "rent": 3,
+     "land": 146,
+     "park": 0
+    },
+    "番路鄉": {
+     "sale": 56,
+     "presale": 8,
+     "rent": 38,
+     "land": 165,
+     "park": 4
+    },
+    "竹崎鄉": {
+     "sale": 89,
+     "presale": 0,
+     "rent": 16,
+     "land": 220,
+     "park": 0
+    },
+    "義竹鄉": {
+     "sale": 20,
+     "presale": 1,
+     "rent": 0,
+     "land": 213,
+     "park": 0
+    },
+    "阿里山鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 30,
+     "park": 0
+    },
+    "鹿草鄉": {
+     "sale": 25,
+     "presale": 21,
+     "rent": 1,
+     "land": 275,
+     "park": 0
+    }
+   }
+  },
+  "T": {
+   "name": "屏東縣",
+   "sale": 7434,
+   "presale": 964,
+   "rent": 2796,
+   "land": 6935,
+   "park": 27,
+   "from": 20240531,
+   "to": 20261116,
+   "districts": {
+    "三地門鄉": {
+     "sale": 1,
+     "presale": 0,
+     "rent": 0,
+     "land": 107,
+     "park": 0
+    },
+    "九如鄉": {
+     "sale": 220,
+     "presale": 10,
+     "rent": 9,
+     "land": 229,
+     "park": 0
+    },
+    "佳冬鄉": {
+     "sale": 75,
+     "presale": 11,
+     "rent": 1,
+     "land": 158,
+     "park": 0
+    },
+    "來義鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 36,
+     "park": 0
+    },
+    "內埔鄉": {
+     "sale": 789,
+     "presale": 54,
+     "rent": 1296,
+     "land": 762,
+     "park": 2
+    },
+    "南州鄉": {
+     "sale": 61,
+     "presale": 0,
+     "rent": 0,
+     "land": 118,
+     "park": 0
+    },
+    "屏東市": {
+     "sale": 2683,
+     "presale": 308,
+     "rent": 989,
+     "land": 505,
+     "park": 22
+    },
+    "崁頂鄉": {
+     "sale": 51,
+     "presale": 10,
+     "rent": 4,
+     "land": 140,
+     "park": 0
+    },
+    "恆春鎮": {
+     "sale": 333,
+     "presale": 34,
+     "rent": 19,
+     "land": 311,
+     "park": 0
+    },
+    "新園鄉": {
+     "sale": 203,
+     "presale": 54,
+     "rent": 11,
+     "land": 295,
+     "park": 0
+    },
+    "新埤鄉": {
+     "sale": 53,
+     "presale": 1,
+     "rent": 5,
+     "land": 183,
+     "park": 0
+    },
+    "春日鄉": {
+     "sale": 1,
+     "presale": 0,
+     "rent": 0,
+     "land": 89,
+     "park": 0
+    },
+    "東港鎮": {
+     "sale": 518,
+     "presale": 50,
+     "rent": 65,
+     "land": 309,
+     "park": 2
+    },
+    "枋寮鄉": {
+     "sale": 157,
+     "presale": 6,
+     "rent": 15,
+     "land": 302,
+     "park": 0
+    },
+    "枋山鄉": {
+     "sale": 9,
+     "presale": 0,
+     "rent": 4,
+     "land": 60,
+     "park": 0
+    },
+    "林邊鄉": {
+     "sale": 75,
+     "presale": 6,
+     "rent": 5,
+     "land": 89,
+     "park": 0
+    },
+    "泰武鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 38,
+     "park": 0
+    },
+    "滿州鄉": {
+     "sale": 4,
+     "presale": 0,
+     "rent": 0,
+     "land": 96,
+     "park": 0
+    },
+    "潮州鎮": {
+     "sale": 798,
+     "presale": 102,
+     "rent": 196,
+     "land": 307,
+     "park": 1
+    },
+    "牡丹鄉": {
+     "sale": 5,
+     "presale": 0,
+     "rent": 0,
+     "land": 111,
+     "park": 0
+    },
+    "獅子鄉": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 2,
+     "land": 98,
+     "park": 0
+    },
+    "琉球鄉": {
+     "sale": 16,
+     "presale": 0,
+     "rent": 1,
+     "land": 243,
+     "park": 0
+    },
+    "瑪家鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 40,
+     "park": 0
+    },
+    "竹田鄉": {
+     "sale": 83,
+     "presale": 3,
+     "rent": 8,
+     "land": 211,
+     "park": 0
+    },
+    "萬丹鄉": {
+     "sale": 430,
+     "presale": 100,
+     "rent": 62,
+     "land": 387,
+     "park": 0
+    },
+    "萬巒鄉": {
+     "sale": 65,
+     "presale": 2,
+     "rent": 2,
+     "land": 243,
+     "park": 0
+    },
+    "車城鄉": {
+     "sale": 40,
+     "presale": 0,
+     "rent": 0,
+     "land": 59,
+     "park": 0
+    },
+    "里港鄉": {
+     "sale": 204,
+     "presale": 31,
+     "rent": 20,
+     "land": 240,
+     "park": 0
+    },
+    "長治鄉": {
+     "sale": 288,
+     "presale": 148,
+     "rent": 65,
+     "land": 359,
+     "park": 0
+    },
+    "霧臺鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 26,
+     "park": 0
+    },
+    "高樹鄉": {
+     "sale": 61,
+     "presale": 0,
+     "rent": 0,
+     "land": 359,
+     "park": 0
+    },
+    "鹽埔鄉": {
+     "sale": 101,
+     "presale": 0,
+     "rent": 3,
+     "land": 259,
+     "park": 0
+    },
+    "麟洛鄉": {
+     "sale": 107,
+     "presale": 34,
+     "rent": 14,
+     "land": 166,
+     "park": 0
+    }
+   }
+  },
+  "U": {
+   "name": "花蓮縣",
+   "sale": 3171,
+   "presale": 366,
+   "rent": 2374,
+   "land": 2095,
+   "park": 12,
+   "from": 20240601,
+   "to": 20261111,
+   "districts": {
+    "光復鄉": {
+     "sale": 24,
+     "presale": 0,
+     "rent": 7,
+     "land": 151,
+     "park": 0
+    },
+    "卓溪鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 62,
+     "park": 0
+    },
+    "吉安鄉": {
+     "sale": 887,
+     "presale": 77,
+     "rent": 475,
+     "land": 344,
+     "park": 1
+    },
+    "壽豐鄉": {
+     "sale": 140,
+     "presale": 0,
+     "rent": 102,
+     "land": 244,
+     "park": 0
+    },
+    "富里鄉": {
+     "sale": 35,
+     "presale": 0,
+     "rent": 2,
+     "land": 177,
+     "park": 0
+    },
+    "新城鄉": {
+     "sale": 219,
+     "presale": 38,
+     "rent": 97,
+     "land": 110,
+     "park": 0
+    },
+    "玉里鎮": {
+     "sale": 221,
+     "presale": 21,
+     "rent": 16,
+     "land": 283,
+     "park": 1
+    },
+    "瑞穗鄉": {
+     "sale": 47,
+     "presale": 0,
+     "rent": 16,
+     "land": 120,
+     "park": 0
+    },
+    "秀林鄉": {
+     "sale": 13,
+     "presale": 0,
+     "rent": 0,
+     "land": 145,
+     "park": 0
+    },
+    "花蓮市": {
+     "sale": 1544,
+     "presale": 230,
+     "rent": 1656,
+     "land": 195,
+     "park": 10
+    },
+    "萬榮鄉": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 1,
+     "land": 96,
+     "park": 0
+    },
+    "豐濱鄉": {
+     "sale": 9,
+     "presale": 0,
+     "rent": 0,
+     "land": 51,
+     "park": 0
+    },
+    "鳳林鎮": {
+     "sale": 29,
+     "presale": 0,
+     "rent": 2,
+     "land": 117,
+     "park": 0
+    }
+   }
+  },
+  "V": {
+   "name": "臺東縣",
+   "sale": 1575,
+   "presale": 284,
+   "rent": 694,
+   "land": 1657,
+   "park": 16,
+   "from": 20240531,
+   "to": 20261111,
+   "districts": {
+    "卑南鄉": {
+     "sale": 91,
+     "presale": 2,
+     "rent": 24,
+     "land": 158,
+     "park": 0
+    },
+    "台東市": {
+     "sale": 1104,
+     "presale": 272,
+     "rent": 660,
+     "land": 560,
+     "park": 3
+    },
+    "大武鄉": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 1,
+     "land": 58,
+     "park": 0
+    },
+    "太麻里鄉": {
+     "sale": 213,
+     "presale": 0,
+     "rent": 2,
+     "land": 56,
+     "park": 13
+    },
+    "延平鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 33,
+     "park": 0
+    },
+    "成功鎮": {
+     "sale": 57,
+     "presale": 0,
+     "rent": 3,
+     "land": 137,
+     "park": 0
+    },
+    "東河鄉": {
+     "sale": 23,
+     "presale": 0,
+     "rent": 1,
+     "land": 99,
+     "park": 0
+    },
+    "池上鄉": {
+     "sale": 24,
+     "presale": 0,
+     "rent": 2,
+     "land": 73,
+     "park": 0
+    },
+    "海端鄉": {
+     "sale": 1,
+     "presale": 0,
+     "rent": 0,
+     "land": 15,
+     "park": 0
+    },
+    "綠島鄉": {
+     "sale": 1,
+     "presale": 0,
+     "rent": 0,
+     "land": 35,
+     "park": 0
+    },
+    "達仁鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 45,
+     "park": 0
+    },
+    "金峰鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 34,
+     "park": 0
+    },
+    "長濱鄉": {
+     "sale": 14,
+     "presale": 0,
+     "rent": 0,
+     "land": 119,
+     "park": 0
+    },
+    "關山鎮": {
+     "sale": 26,
+     "presale": 10,
+     "rent": 0,
+     "land": 83,
+     "park": 0
+    },
+    "鹿野鄉": {
+     "sale": 18,
+     "presale": 0,
+     "rent": 1,
+     "land": 152,
+     "park": 0
+    }
+   }
+  },
+  "W": {
+   "name": "金門縣",
+   "sale": 838,
+   "presale": 96,
+   "rent": 23,
+   "land": 868,
+   "park": 8,
+   "from": 20240602,
+   "to": 20261110,
+   "districts": {
+    "烈嶼鄉": {
+     "sale": 14,
+     "presale": 0,
+     "rent": 0,
+     "land": 64,
+     "park": 0
+    },
+    "金城鎮": {
+     "sale": 155,
+     "presale": 23,
+     "rent": 11,
+     "land": 152,
+     "park": 1
+    },
+    "金寧鄉": {
+     "sale": 379,
+     "presale": 66,
+     "rent": 9,
+     "land": 276,
+     "park": 0
+    },
+    "金沙鎮": {
+     "sale": 65,
+     "presale": 0,
+     "rent": 2,
+     "land": 254,
+     "park": 0
+    },
+    "金湖鎮": {
+     "sale": 225,
+     "presale": 7,
+     "rent": 1,
+     "land": 122,
+     "park": 7
+    }
+   }
+  },
+  "X": {
+   "name": "澎湖縣",
+   "sale": 465,
+   "presale": 11,
+   "rent": 204,
+   "land": 1346,
+   "park": 1,
+   "from": 20240531,
+   "to": 20261104,
+   "districts": {
+    "七美鄉": {
+     "sale": 2,
+     "presale": 0,
+     "rent": 0,
+     "land": 24,
+     "park": 0
+    },
+    "望安鄉": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 0,
+     "land": 8,
+     "park": 0
+    },
+    "湖西鄉": {
+     "sale": 26,
+     "presale": 0,
+     "rent": 1,
+     "land": 364,
+     "park": 0
+    },
+    "白沙鄉": {
+     "sale": 15,
+     "presale": 0,
+     "rent": 0,
+     "land": 71,
+     "park": 0
+    },
+    "西嶼鄉": {
+     "sale": 10,
+     "presale": 0,
+     "rent": 0,
+     "land": 82,
+     "park": 0
+    },
+    "馬公市": {
+     "sale": 409,
+     "presale": 11,
+     "rent": 203,
+     "land": 797,
+     "park": 1
+    }
+   }
+  },
+  "Z": {
+   "name": "連江縣",
+   "sale": 8,
+   "presale": 0,
+   "rent": 0,
+   "land": 51,
+   "park": 0,
+   "from": 20240904,
+   "to": 20260820,
+   "districts": {
+    "北竿鄉": {
+     "sale": 5,
+     "presale": 0,
+     "rent": 0,
+     "land": 14,
+     "park": 0
+    },
+    "南竿鄉": {
+     "sale": 3,
+     "presale": 0,
+     "rent": 0,
+     "land": 27,
+     "park": 0
+    },
+    "東引鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 3,
+     "park": 0
+    },
+    "莒光鄉": {
+     "sale": 0,
+     "presale": 0,
+     "rent": 0,
+     "land": 7,
+     "park": 0
+    }
+   }
+  }
+ }
+}
